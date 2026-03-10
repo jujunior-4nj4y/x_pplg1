@@ -1,0 +1,27 @@
+#kakek{
+    background-color:  red;
+    height: 300px;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+#bapak1, #bapak2{
+    width: 100%;
+    background-color: red;
+    height: 40%;
+    display: flex;
+}
+
+#anak2, #anak5{
+    width: 15%;
+    background-color: rgb(255, 0, 0);
+}
+
+#anak1,#anak3,#anak4,#anak6{
+    width: 42.5%;
+    display: flex;
+    height: 100%;
+    background-color: azure;
+}

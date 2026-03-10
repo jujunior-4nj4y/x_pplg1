@@ -1,0 +1,41 @@
+#bapak{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    background-color: rgb(255, 0, 0);
+
+    /* alur */
+    /* justify-content = ikut alur */
+    /* align-items = isinya */
+    align-items: center;
+    justify-content: center;
+    /* flex-direction: column; */
+    /* value */
+    /* 1. start = awal  */
+    /* 1. center = tengah  */
+    /* 1. end = akhir  */
+    
+    /* position */
+    
+
+
+}
+
+#anak1, #anak2, #anak3{
+    width: 100px;
+    height: 100px;
+    display: flex;
+}
+
+#anak1{
+    background-color: aliceblue;
+
+}
+
+#anak2{
+    background-color: chartreuse;
+}
+
+#anak3{
+    background-color: deeppink;
+}
